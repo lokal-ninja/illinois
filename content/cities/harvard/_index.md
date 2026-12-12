@@ -1,6 +1,6 @@
 ---
 title: Harvard
 url: /harvard/
-latitude: 42.42
-longitude: -88.617
+latitude: 42.405
+longitude: -88.613
 ---

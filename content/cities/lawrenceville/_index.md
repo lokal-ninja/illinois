@@ -1,6 +1,6 @@
 ---
 title: Lawrenceville
 url: /lawrenceville/
-latitude: 38.729
-longitude: -87.697
+latitude: 38.73
+longitude: -87.687
 ---

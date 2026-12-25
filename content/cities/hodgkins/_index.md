@@ -1,6 +1,6 @@
 ---
 title: Hodgkins
 url: /hodgkins/
-latitude: 41.779
-longitude: -87.859
+latitude: 41.78
+longitude: -87.864
 ---
